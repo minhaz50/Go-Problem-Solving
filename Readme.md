@@ -1,4 +1,5 @@
-###Problem 1: Simple Calculator
+### Problem 1: Simple Calculator
+
 Create a calculator program that:
 
 Takes two numbers and an operator (+, -, \*, /) as input
